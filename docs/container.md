@@ -9,8 +9,8 @@ no constructor dependencies, and it is why Scriptify needs no configuration at a
 in the common case. A class that *does* take constructor arguments, however, fails:
 
 ```plaintext
-Too few arguments to function Some\Name\Space\MyExistingClass::__construct(),
-0 passed and exactly 1 expected
+Cannot build Some\Name\Space\MyExistingClass: its constructor requires 1 argument(s), and no PSR-11
+container was offered. Point --bootstrap at a file that returns one, or pass it to Launcher or Runner.
 ```
 
 If your application already builds that class through a [PSR-11](https://www.php-fig.org/psr/psr-11/)

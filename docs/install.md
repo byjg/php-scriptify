@@ -7,7 +7,7 @@ sidebar_position: 4
 This option allows you to create a system service from any PHP class. 
 
 ## Test the class/method call from the command line
-First, you need to test how ro call the method from the command line:
+First, you need to test how to call the method from the command line:
 
 ```bash
 scriptify run \
@@ -20,7 +20,7 @@ scriptify run \
 ## Create the daemon process
 If everything is ok, now you can "scriptify" this class (as root):
 
-```php
+```bash
 scriptify install --template=systemd mydaemon \
     --class "\\Some\\Name\\Space\\MyExistingClass::someExistingMethod" \
     --rootdir "/path/to/root" \
@@ -43,12 +43,15 @@ To install a command of your own application (`./app payment:sweep`), see
 - initd
 - crond
 
+systemd, upstart and initd run the command with `--daemon`, which calls the method again every second.
+crond does not: its entry runs the command once a minute (`* * * * *`).
+
 
 ## Manage the daemon process
 
 List all "scriptifyd" php classes:
 
-```php
+```bash
 scriptify services --only-names
 ```
 
@@ -65,5 +68,5 @@ sudo service mydaemon start  # or stop, status or restart
 For uninstallation type:
 
 ```bash
-scriptify uninstall mydamon
+scriptify uninstall mydaemon
 ```
