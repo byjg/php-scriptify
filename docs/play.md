@@ -52,4 +52,4 @@ sudo scriptify uninstall tryme
 
 ## What's Happening?
 
-The `TryMe::process` method writes timestamps to `/tmp/tryme.txt` each time it runs. When installed as a systemd service with the `--daemon` flag, it runs continuously in the background.
+The `TryMe::process` method writes timestamps to `/tmp/tryme.txt` each time it runs. The systemd service runs it with the `--daemon` flag, so it runs continuously in the background.

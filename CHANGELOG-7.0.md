@@ -1,8 +1,5 @@
 # Changelog - Version 7.0
 
-> **Status: in development.** This document tracks changes landing on the `7.0` branch.
-> Nothing here is released yet, and the contents may still change.
-
 ## Breaking Changes
 
 - `symfony/console` is now `^7.4 || ^8.0`, up from `^5.4|^6.2|^7.0`.
@@ -102,9 +99,6 @@
 
 - `byjg/jinja-php` is now `^7.0`.
 - `byjg/restserver` is now `^7.0`.
-
-While 7.0 is unreleased these resolve to `7.0.x-dev` from each component's
-`7.0` branch, via `minimum-stability: dev` with `prefer-stable: true`.
 
 ## Toolchain
 

@@ -26,8 +26,8 @@ Scriptify calls it directly:
 
 ```bash
 scriptify run "App/Service/Report::rebuild" --arg 2026-10      # once, from the shell
-scriptify install --template=crond nightly-report \
-    --class "App/Service/Report::rebuild" --rootdir /srv/app   # as a cron job or systemd service
+scriptify install --template=crond report-rebuild \
+    --class "App/Service/Report::rebuild" --rootdir /srv/app   # as a cron job (once a minute) or systemd service
 ```
 
 - **No glue code.** The arguments are passed to the method's parameters, and with a PSR-11
